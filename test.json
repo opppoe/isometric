@@ -1,0 +1,1206 @@
+{
+  "components": [],
+  "connections": [
+    {
+      "id": "conn_qjmrfbkkz",
+      "from": {
+        "x": -19,
+        "z": -2,
+        "y": 0
+      },
+      "to": {
+        "x": 2,
+        "y": 0,
+        "z": -2
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_l0b05yf5x",
+      "from": {
+        "x": 2,
+        "y": 0,
+        "z": -2
+      },
+      "to": {
+        "x": 11,
+        "y": 0,
+        "z": 7
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_lbmzxflar",
+      "from": {
+        "x": 11,
+        "y": 0,
+        "z": 7
+      },
+      "to": {
+        "x": 11,
+        "y": 0,
+        "z": -1
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_hxavygx4y",
+      "from": {
+        "x": -19,
+        "z": -1,
+        "y": 0
+      },
+      "to": {
+        "x": 4,
+        "y": 0,
+        "z": -1
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_t9619hp6j",
+      "from": {
+        "x": 4,
+        "y": 0,
+        "z": -1
+      },
+      "to": {
+        "x": -10,
+        "y": 0,
+        "z": -15
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_hmejyshi1",
+      "from": {
+        "x": -19,
+        "z": 0,
+        "y": 0
+      },
+      "to": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_ym9fn4zei",
+      "from": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "to": {
+        "x": 12,
+        "y": 0,
+        "z": 7
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_uh1j3ptcf",
+      "from": {
+        "x": 12,
+        "y": 0,
+        "z": 7
+      },
+      "to": {
+        "x": 12,
+        "y": 0,
+        "z": -1
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_pcpgwf3xe",
+      "from": {
+        "x": -19,
+        "z": 1,
+        "y": 0
+      },
+      "to": {
+        "x": 7,
+        "y": 0,
+        "z": 1
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_55deleew1",
+      "from": {
+        "x": 7,
+        "y": 0,
+        "z": 1
+      },
+      "to": {
+        "x": 13,
+        "y": 0,
+        "z": 7
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_eu10lil0c",
+      "from": {
+        "x": 13,
+        "y": 0,
+        "z": 7
+      },
+      "to": {
+        "x": 13,
+        "y": 0,
+        "z": -1
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_2wupogjzi",
+      "from": {
+        "x": -19,
+        "z": 2,
+        "y": 0
+      },
+      "to": {
+        "x": 8,
+        "y": 0,
+        "z": 2
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_symhuzig4",
+      "from": {
+        "x": 8,
+        "y": 0,
+        "z": 2
+      },
+      "to": {
+        "x": -10,
+        "y": 0,
+        "z": -16
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_ksifcdiay",
+      "from": {
+        "x": -19,
+        "z": 3,
+        "y": 0
+      },
+      "to": {
+        "x": 10,
+        "y": 0,
+        "z": 3
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_msfigfbeu",
+      "from": {
+        "x": 10,
+        "y": 0,
+        "z": 3
+      },
+      "to": {
+        "x": -10,
+        "y": 0,
+        "z": -17
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_pd0lb434n",
+      "from": {
+        "x": -19,
+        "z": 4,
+        "y": 0
+      },
+      "to": {
+        "x": 18,
+        "y": 0,
+        "z": 4
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_b68u7zk70",
+      "from": {
+        "x": 18,
+        "y": 0,
+        "z": 4
+      },
+      "to": {
+        "x": 18,
+        "y": 0,
+        "z": 15
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_q5sw6243k",
+      "from": {
+        "x": -19,
+        "z": 5,
+        "y": 0
+      },
+      "to": {
+        "x": 17,
+        "y": 0,
+        "z": 5
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_vl4isfmic",
+      "from": {
+        "x": 17,
+        "y": 0,
+        "z": 5
+      },
+      "to": {
+        "x": 17,
+        "y": 0,
+        "z": 15
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_edyzdtgxj",
+      "from": {
+        "x": -19,
+        "z": 6,
+        "y": 0
+      },
+      "to": {
+        "x": 16,
+        "y": 0,
+        "z": 6
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_4n9073ow5",
+      "from": {
+        "x": 16,
+        "y": 0,
+        "z": 6
+      },
+      "to": {
+        "x": 16,
+        "y": 0,
+        "z": 15
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_ahl1tam9p",
+      "from": {
+        "x": -19,
+        "z": 7,
+        "y": 0
+      },
+      "to": {
+        "x": 15,
+        "y": 0,
+        "z": 7
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_lso86sfnl",
+      "from": {
+        "x": 15,
+        "y": 0,
+        "z": 7
+      },
+      "to": {
+        "x": 15,
+        "y": 0,
+        "z": 15
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_nmvfnx89t",
+      "from": {
+        "x": -19,
+        "z": 8,
+        "y": 0
+      },
+      "to": {
+        "x": 14,
+        "y": 0,
+        "z": 8
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_ltrj2a6q5",
+      "from": {
+        "x": 14,
+        "y": 0,
+        "z": 8
+      },
+      "to": {
+        "x": 14,
+        "y": 0,
+        "z": 15
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_0xwqk38he",
+      "from": {
+        "x": -19,
+        "z": 9,
+        "y": 0
+      },
+      "to": {
+        "x": 13,
+        "y": 0,
+        "z": 9
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_3wvgk2t5p",
+      "from": {
+        "x": 13,
+        "y": 0,
+        "z": 9
+      },
+      "to": {
+        "x": 13,
+        "y": 0,
+        "z": 15
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_lb6n3egnj",
+      "from": {
+        "x": 11,
+        "z": 16,
+        "y": 0
+      },
+      "to": {
+        "x": 23,
+        "y": 0,
+        "z": 16
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_b6ljf99ub",
+      "from": {
+        "x": 13,
+        "z": 17,
+        "y": 0
+      },
+      "to": {
+        "x": 13,
+        "y": 0,
+        "z": 22
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_vbipspp02",
+      "from": {
+        "x": 13,
+        "y": 0,
+        "z": 22
+      },
+      "to": {
+        "x": -5,
+        "y": 0,
+        "z": 22
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_fsoevnc0f",
+      "from": {
+        "x": -5,
+        "y": 0,
+        "z": 22
+      },
+      "to": {
+        "x": -5,
+        "y": 0,
+        "z": -8
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_ndira7g5f",
+      "from": {
+        "x": 14,
+        "z": 17,
+        "y": 0
+      },
+      "to": {
+        "x": 14,
+        "y": 0,
+        "z": 23
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_52bc2nxbw",
+      "from": {
+        "x": 14,
+        "y": 0,
+        "z": 23
+      },
+      "to": {
+        "x": -6,
+        "y": 0,
+        "z": 23
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_0ni895w7a",
+      "from": {
+        "x": -6,
+        "y": 0,
+        "z": 23
+      },
+      "to": {
+        "x": -6,
+        "y": 0,
+        "z": -8
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_bu84cbccy",
+      "from": {
+        "x": 15,
+        "z": 17,
+        "y": 0
+      },
+      "to": {
+        "x": 15,
+        "y": 0,
+        "z": 24
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_jvz676w34",
+      "from": {
+        "x": 15,
+        "y": 0,
+        "z": 24
+      },
+      "to": {
+        "x": -7,
+        "y": 0,
+        "z": 24
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_6yemtljr4",
+      "from": {
+        "x": -7,
+        "y": 0,
+        "z": 24
+      },
+      "to": {
+        "x": -7,
+        "y": 0,
+        "z": -8
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_eapuqa2y2",
+      "from": {
+        "x": 16,
+        "z": 17,
+        "y": 0
+      },
+      "to": {
+        "x": 16,
+        "y": 0,
+        "z": 25
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_g9rrzm7y4",
+      "from": {
+        "x": 16,
+        "y": 0,
+        "z": 25
+      },
+      "to": {
+        "x": -8,
+        "y": 0,
+        "z": 25
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_w27ore2nj",
+      "from": {
+        "x": -8,
+        "y": 0,
+        "z": 25
+      },
+      "to": {
+        "x": -8,
+        "y": 0,
+        "z": -8
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_yuixa61t8",
+      "from": {
+        "x": 17,
+        "z": 17,
+        "y": 0
+      },
+      "to": {
+        "x": 17,
+        "y": 0,
+        "z": 26
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_dbcvtz945",
+      "from": {
+        "x": 17,
+        "y": 0,
+        "z": 26
+      },
+      "to": {
+        "x": -9,
+        "y": 0,
+        "z": 26
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    },
+    {
+      "id": "conn_hpxvj3bxe",
+      "from": {
+        "x": -9,
+        "y": 0,
+        "z": 26
+      },
+      "to": {
+        "x": -9,
+        "y": 0,
+        "z": -8
+      },
+      "color": "#5b8dee",
+      "width": 1,
+      "layerId": "layer_1",
+      "fontSize": 10,
+      "textColor": "#ffffff",
+      "showDim": true
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer_1",
+      "name": "Layer 1",
+      "visible": true,
+      "active": true
+    }
+  ],
+  "symbols": [
+    {
+      "id": "sym_1776962642224",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 9,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962643466",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 8,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962644255",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 7,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962644691",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 6,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962645209",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 5,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962645591",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 4,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962646052",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 3,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962646483",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 2,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962646889",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 1,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962647277",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": 0,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962647593",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": -1,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962647925",
+      "type": "valve",
+      "gx": -19,
+      "gy": 0,
+      "gz": -2,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "x",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962650850",
+      "type": "flange",
+      "gx": 13,
+      "gy": 0,
+      "gz": 17,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962651331",
+      "type": "flange",
+      "gx": 14,
+      "gy": 0,
+      "gz": 17,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962651726",
+      "type": "flange",
+      "gx": 15,
+      "gy": 0,
+      "gz": 17,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962652158",
+      "type": "flange",
+      "gx": 16,
+      "gy": 0,
+      "gz": 17,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962652567",
+      "type": "flange",
+      "gx": 17,
+      "gy": 0,
+      "gz": 17,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962653205",
+      "type": "flange",
+      "gx": 13,
+      "gy": 0,
+      "gz": 15,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962653566",
+      "type": "flange",
+      "gx": 14,
+      "gy": 0,
+      "gz": 15,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962654008",
+      "type": "flange",
+      "gx": 15,
+      "gy": 0,
+      "gz": 15,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962654460",
+      "type": "flange",
+      "gx": 16,
+      "gy": 0,
+      "gz": 15,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962654836",
+      "type": "flange",
+      "gx": 17,
+      "gy": 0,
+      "gz": 15,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962655622",
+      "type": "flange",
+      "gx": 18,
+      "gy": 0,
+      "gz": 15,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962659882",
+      "type": "valve",
+      "gx": 11,
+      "gy": 0,
+      "gz": -1,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962660151",
+      "type": "valve",
+      "gx": 12,
+      "gy": 0,
+      "gz": -1,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962660548",
+      "type": "valve",
+      "gx": 13,
+      "gy": 0,
+      "gz": -1,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962671798",
+      "type": "valve",
+      "gx": -10,
+      "gy": 0,
+      "gz": -15,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "y",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962672090",
+      "type": "valve",
+      "gx": -10,
+      "gy": 0,
+      "gz": -16,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "y",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962672406",
+      "type": "valve",
+      "gx": -10,
+      "gy": 0,
+      "gz": -17,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "y",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962682164",
+      "type": "flange",
+      "gx": -5,
+      "gy": 0,
+      "gz": 21,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962682868",
+      "type": "flange",
+      "gx": -6,
+      "gy": 0,
+      "gz": 22,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962683400",
+      "type": "flange",
+      "gx": -7,
+      "gy": 0,
+      "gz": 23,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962683977",
+      "type": "flange",
+      "gx": -8,
+      "gy": 0,
+      "gz": 24,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    },
+    {
+      "id": "sym_1776962706484",
+      "type": "flange",
+      "gx": -9,
+      "gy": 0,
+      "gz": 25,
+      "layerId": "layer_1",
+      "color": "#5b8dee",
+      "axis": "z",
+      "rotation": 0
+    }
+  ]
+}

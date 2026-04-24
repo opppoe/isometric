@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isometric Piping Drawing - Hook-up Piping</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="toolbar">
+    <div class="toolbar-brand">
+      <div class="logo">P</div>
+      <div>
+        <h1>ISO PIPE<span> v1.0</span></h1>
+      </div>
+    </div>
+
+    <button class="tb-btn active" id="tool-select" title="Select (V)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/><path d="M13 13l6 6"/>
+      </svg>
+    </button>
+    <button class="tb-btn" id="tool-pipe" title="Draw Pipe (P)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="5" y1="19" x2="19" y2="5" />
+      </svg>
+    </button>
+    <button class="tb-btn" id="tool-eraser" title="Eraser (E)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21" />
+        <path d="m22 21H7" />
+        <path d="m5 11 9 9" />
+      </svg>
+    </button>
+    <button class="tb-btn" id="tool-area-eraser" title="Area Delete (A)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M9 9l6 6M15 9l-6 6"/>
+      </svg>
+    </button>
+    <button class="tb-btn" id="tool-pan" title="Pan (H)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l3-3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/>
+      </svg>
+    </button>
+    <button class="tb-btn" id="tool-crossing" data-tool="crossing" title="교차 반전 (클릭 시 위아래 변경)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="6" y1="6" x2="18" y2="18" />
+        <line x1="18" y1="6" x2="13.5" y2="10.5" />
+        <line x1="10.5" y1="13.5" x2="6" y2="18" />
+      </svg>
+    </button>
+    
+    <div class="toolbar-sep"></div>
+
+    <div class="tool-group" id="symbol-tools" style="display: flex; gap: 4px; overflow-x: auto; padding: 4px 2px;">
+      <button class="tb-btn" data-symbol="blind-flange" title="블라인드 플랜지" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="14" x2="12" y2="22" stroke-opacity="0.4"/>
+          <line x1="6" y1="6" x2="18" y2="6"/><line x1="6" y1="14" x2="18" y2="14"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="flange" title="플랜지" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="8" x2="12" y2="22" stroke-opacity="0.4"/>
+          <line x1="6" y1="8" x2="18" y2="8"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="union" title="유니온" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="16" x2="12" y2="22" stroke-opacity="0.4"/>
+          <line x1="8" y1="6" x2="16" y2="6"/><line x1="4" y1="11" x2="20" y2="11"/><line x1="8" y1="16" x2="16" y2="16"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="cap" title="캡" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="12" x2="12" y2="22" stroke-opacity="0.4"/>
+          <path d="M5 12 Q12 2 19 12" /><line x1="5" y1="12" x2="19" y2="12"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="valve" title="밸브" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <polygon points="6,4 18,20 6,20 18,4"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="reducer" title="레듀샤" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="16" x2="12" y2="22" stroke-opacity="0.4"/>
+          <path d="M12 4 L18 16 L6 16 Z" />
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="socket" title="소켓" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="14" x2="12" y2="22" stroke-opacity="0.4"/>
+          <rect x="6" y="4" width="12" height="10" />
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="regulator" title="레귤레이터" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="9"/>
+          <text x="12" y="16" font-size="12" text-anchor="middle" fill="currentColor" stroke="none" font-weight="bold" font-family="Arial">R</text>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="filter" title="필터" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="9"/>
+          <text x="12" y="16" font-size="12" text-anchor="middle" fill="currentColor" stroke="none" font-weight="bold" font-family="Arial">F</text>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="damper" title="댐퍼" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="18" x2="20" y2="18"/>
+          <line x1="4" y1="20" x2="20" y2="4"/>
+          <circle cx="12" cy="12" r="5" fill="none"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="beam-clamp" title="빔클램프" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="8" y1="4" x2="8" y2="20" />
+          <line x1="8" y1="4" x2="16" y2="4" />
+          <line x1="8" y1="12" x2="16" y2="12" />
+          <line x1="8" y1="20" x2="16" y2="20" />
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="female-nut" title="피메일너트" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="16" x2="12" y2="22" stroke-opacity="0.4"/>
+          <polyline points="6,6 6,16 18,16 18,6"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="male-nut" title="메일너트" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="12" y1="6" x2="12" y2="22" stroke-opacity="0.4"/>
+          <polyline points="6,16 6,6 18,6 18,16"/>
+        </svg>
+      </button>
+      <button class="tb-btn" data-symbol="weld" title="용접" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="5" fill="#e74c3c" stroke="#c0392b"/>
+        </svg>
+      </button>
+    </div>
+    
+    <div class="toolbar-sep"></div>
+
+    <div class="toolbar-spacer"></div>
+
+    <button class="tb-btn" id="btn-undo" title="Undo (Ctrl+Z)">↩️</button>
+    <button class="tb-btn" id="btn-redo" title="Redo (Ctrl+Y)">↪️</button>
+    <button class="tb-btn danger" id="btn-clear" title="Clear All">🗑️</button>
+    <button class="tb-btn" id="btn-import" title="Load JSON">📂</button>
+    <button class="tb-btn" id="btn-export" title="Save JSON" style="background: var(--accent); color: white; border: none;">💾</button>
+    <input type="file" id="input-import" style="display: none;" accept=".json">
+  </div>
+
+  <div id="main">
+    <aside id="palette" style="overflow-y: auto;">
+      <div class="palette-tabs">
+        <button class="palette-tab active" data-tab="tab-style">Style</button>
+        <button class="palette-tab" data-tab="tab-grid">Grid</button>
+        <button class="palette-tab" data-tab="tab-layers">Layers</button>
+      </div>
+      <div class="palette-body">
+        
+        <!-- STYLE TAB -->
+        <div id="tab-style" class="tab-content active">
+          <div class="prop-group">
+            <div class="prop-group-header">Default Style</div>
+            <div class="prop-row">
+              <div class="prop-label">Line Color</div>
+              <div class="prop-value"><input type="color" id="default-color" value="#5b8dee"></div>
+            </div>
+            <div class="prop-row">
+              <div class="prop-label">Line Width</div>
+              <div class="prop-value">
+                <input type="range" id="slider-default-width" min="1" max="10" value="1" style="width: 80px;">
+                <input type="number" id="default-width" value="1" style="width: 45px;">
+              </div>
+            </div>
+            <div class="prop-row">
+              <div class="prop-label">Brush Size</div>
+              <div class="prop-value">
+                <input type="range" id="slider-eraser-brush-size" min="5" max="100" value="20" style="width: 80px;">
+                <input type="number" id="eraser-brush-size" value="20" style="width: 45px;">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GRID TAB -->
+        <div id="tab-grid" class="tab-content">
+          <div class="prop-group">
+            <div class="prop-group-header">Grid Settings</div>
+            <div class="prop-row">
+              <div class="prop-label">Show Grid</div>
+              <div class="prop-value"><input type="checkbox" id="check-grid" checked></div>
+            </div>
+            <div class="prop-row">
+              <div class="prop-label">Grid Value</div>
+              <div class="prop-value"><input type="number" id="input-unit-scale" value="300" style="width: 55px;"></div>
+            </div>
+            <div class="prop-row">
+              <div class="prop-label">Spacing</div>
+              <div class="prop-value">
+                <input type="range" id="slider-grid-size" min="10" max="150" value="40" style="width: 80px;">
+                <input type="number" id="input-grid-size" value="40" style="width: 45px;">
+              </div>
+            </div>
+            <div class="prop-row">
+              <div class="prop-label">Grid Color</div>
+              <div class="prop-value"><input type="color" id="input-grid-color" value="#2a2e39"></div>
+            </div>
+            <div class="prop-row">
+              <div class="prop-label">Grid Width</div>
+              <div class="prop-value">
+                <input type="range" id="slider-grid-width" min="0.5" max="5" step="0.5" value="0.5" style="width: 80px;">
+                <input type="number" id="input-grid-width" min="0.5" max="5" step="0.5" value="0.5" style="width: 45px;">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAYERS TAB -->
+        <div id="tab-layers" class="tab-content">
+          <div class="prop-group">
+            <div class="prop-group-header" style="display: flex; justify-content: space-between; align-items: center;">
+              <div style="display: flex; align-items: center; gap: 6px;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="opacity: 0.7;">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
+                <span>Layers</span>
+              </div>
+              <button class="icon-btn" id="btn-add-layer" title="Add Layer" style="background: none; border: none; color: var(--text-muted); cursor: pointer; padding: 2px; display: flex; align-items: center;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </button>
+            </div>
+            <div id="layer-list">
+              <!-- Layers will be injected here -->
+            </div>
+          </div>
+        </div>
+
+        <div id="props-section" style="border-top: 2px solid var(--border); margin-top: 10px;">
+          <div class="panel-header" style="background: rgba(255,255,255,0.03); margin: 0 -8px;">Item Properties</div>
+          <div id="props-content">
+            <div class="props-empty">
+              <div class="icon">📋</div>
+              Select an item
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main id="canvas-area">
+      <canvas id="iso-canvas"></canvas>
+      
+      <div id="statusbar">
+        <div class="status-item"><span>Pos:</span> <span id="status-pos">0, 0, 0</span></div>
+        <div class="status-item">Zoom: <span id="status-zoom">100%</span></div>
+        <div class="status-item"><span>Items:</span> <span id="status-count">0</span></div>
+      </div>
+    </main>
+  </div>
+
+  <div id="notification"></div>
+
+  <script src="js/app_all.js?v=0.8.0"></script>
+</body>
+</html>
